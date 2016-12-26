@@ -16,4 +16,9 @@
 <h3>Original orange flap with missing pixel (left), upscaled and edited texture (right) <br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/orange_flap.png" alt="orange flap" width=256 height=256></img>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_64x64_0f7a1f24224ee270_14.png" alt="orange flap"></img><br>
+<h3>Original blue and green flaps:</h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blgr_long_flaps.png" alt="blue and green long flaps" width=512 height=256></img><br>
+<h3>Manually upscaled blue and green flaps:</h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_128x64_eb3a3c1b9a2a84b2_14.png" alt="blue and green long flaps retexture"></img><br>
+
 </p>
