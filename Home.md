@@ -1,11 +1,11 @@
 <p>
-<h3>Original blue goo texture: </h3>
+<h3>Original blue goo texture:</h3>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo.png" alt="blue goo" align="middle" width=512 height=512></img><br>
-<h3>Upscaled using waifu2x: </h3>
+<h3>Upscaled using waifu2x:</h3>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_256x256_m_08c64b9eaafb8ad4_14.png" alt="blue goo upscale" align="middle"></img><br>
 <h3>Original pink goo texture: </h3>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/pink_goo.png" alt="pink goo" align="middle" width=512 height=512></img><br>
-<h3>Upscale: </h3>
+<h3>Upscaled using waifu2x:</h3>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_256x256_335f03b0b3452fda_14.png" alt="pink goo upscale" align="middle"></img><br>
 <h3>Original main menu A block (left), custom retexture (right) </h3>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/a_block.png" alt="a block" width=256 height=256></img>
@@ -22,4 +22,8 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_128x64_eb3a3c1b9a2a84b2_14.png" alt="blue and green long flaps retexture"></img><br>
 <h3>"The Manta Storm" pollution map comparison:</h3><br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/map4_comparison.png" alt="The Manta Storm pollution map comparison"></img><br>
+<h3>Noki Bay Granite</h3><br>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/granite.png" alt="The Manta Storm pollution map comparison"></img><br>
+<h3>Upscaled using waifu2x:</h3><br>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_512x512_e3bb22ff8e480f95_14.png" alt="granite upscale"></img><br>
 </p>
