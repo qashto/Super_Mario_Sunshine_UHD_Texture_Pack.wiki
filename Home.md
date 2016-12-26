@@ -22,7 +22,7 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_128x64_eb3a3c1b9a2a84b2_14.png" alt="blue and green long flaps retexture"></img><br>
 <h3>"The Manta Storm" pollution map comparison:</h3><br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/map4_comparison.png" alt="The Manta Storm pollution map comparison"></img><br>
-<h3>Noki Bay Granite</h3><br>
+<h3>Original Noki Bay Granite:</h3><br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/granite.png" alt="granite" width=512 height=512></img><br>
 <h3>Upscaled using waifu2x:</h3><br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_512x512_e3bb22ff8e480f95_14.png" alt="granite upscale"></img><br>
