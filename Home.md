@@ -20,5 +20,6 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blgr_long_flaps.png" alt="blue and green long flaps" width=512 height=256></img><br>
 <h3>Manually upscaled blue and green flaps:</h3>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_128x64_eb3a3c1b9a2a84b2_14.png" alt="blue and green long flaps retexture"></img><br>
-
+<h3>"The Manta Storm" pollution map comparison:</h3><br>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/map4_comparison.png" alt="The Manta Storm pollution map comparison" width=512 height=512></img><br>
 </p>
