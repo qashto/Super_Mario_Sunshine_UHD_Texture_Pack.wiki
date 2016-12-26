@@ -1,31 +1,17 @@
-Original blue goo texture:
+<p>
+<h3>Original blue goo texture: </h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo.png" alt="blue goo" align="middle" width=1024 height=1024></img><br>
+<h3>Upscaled using waifu2x: </h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_256x256_m_08c64b9eaafb8ad4_14.png" alt="blue goo upscale" align="middle"></img><br>
+<h3>Original pink goo texture: </h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/pink_goo.png" alt="pink goo" align="middle" width=1024 height=1024></img><br>
+<h3>Upscale: </h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_256x256_335f03b0b3452fda_14.png" alt="pink goo upscale" align="middle"></img><br>
+<h3>Original main menu A block (left), custom retexture (right) </h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/a_block.png" alt="a block" width=256 height=256></img>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_64x64_e21bd86aa357fc08_14.png" alt="a block retexture"></img><br>
+<h3>Original wanted poster (left), edited screenshot from in-game cutscene (right) </h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/wanted.png" alt="wanted" width=256 height=256></img>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_64x64_c87c40cf338d24f3_14.png" alt="wanted cutscene edit"></img><br>
 
-![](https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo.png)
-
-Upscaled using waifu2x:
-
-![](https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_256x256_m_08c64b9eaafb8ad4_14.png)
-
-Original pink goo texture:
-
-![](https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/pink_goo.png)
-
-Upscale:
-
-![](https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_256x256_335f03b0b3452fda_14.png)
-
-Original main menu A block:
-
-![](https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/a_block.png)
-
-Custom retexture:
-
-![](https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_64x64_e21bd86aa357fc08_14.png)
-
-Original wanted poster:
-
-![](https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/wanted.png)
-
-Edited screenshot from in-game cutscene:
-
-![](https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/GMSE01/tex1_64x64_c87c40cf338d24f3_14.png)
+</p>
