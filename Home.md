@@ -7,6 +7,9 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo_img.png" alt="orginal blue goo in game screenshot" align="middle"></img><br>
 <h3>Upscaled blue goo, in-game screenshot (view in new tab):</h3>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo_img_up.png" alt="upscaled blue goo in game screenshot" align="middle"></img><br>
+<h3>Life Retextures using waifu2x and Inkscape</h3>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/life.png"></img>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/life_retex.png"></img><br>
 <h3>Original pipe goo:</h3>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/tex1_32x32_fa65e52b8cc76134_14.png" alt="pipe goo" width=256 height=256></img><br>
 <h3>Upscaled 32x pipe goo:</h3>
