@@ -3,10 +3,6 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/tex1_256x256_m_08c64b9eaafb8ad4_14.png" alt="blue goo" align="middle" width=512 height=512></img><br>
 ### Upscaled 16x using waifu2x:
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/goo/tex1_256x256_m_08c64b9eaafb8ad4_14.png" alt="blue goo upscale" align="middle"></img><br>
-### Original blue goo, in-game screenshot (view in new tab):
-<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo_img_up.png" alt="orginal blue goo in game screenshot" align="middle"></img><br>
-### Upscaled blue goo, in-game screenshot (view in new tab):
-<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo_img_up.png" alt="upscaled blue goo in game screenshot" align="middle"></img><br>
 ### Original Life Sun textures:
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/life_sun.png"></img>
 ### Retextured using waifu2x and Inkscape:
@@ -43,3 +39,7 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/goo/tex1_256x256_m_f8922136639e8aa3_14.png"></img><br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/tex1_256x256_436f2c3599826892_14.png" width=512 height=512></img><br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/goo/tex1_256x256_436f2c3599826892_14.png"></img><br>
+### Original blue goo, in-game screenshot (view in new tab):
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo_img_up.png" alt="orginal blue goo in game screenshot" align="middle"></img><br>
+### Upscaled blue goo, in-game screenshot (view in new tab):
+<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo_img_up.png" alt="upscaled blue goo in game screenshot" align="middle"></img><br>
