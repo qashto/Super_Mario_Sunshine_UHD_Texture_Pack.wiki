@@ -14,9 +14,6 @@
 ### Original main menu A block (left), custom retexture 4x (right) 
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/a_block.png" alt="a block" width=256 height=256></img>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/gui/save_blocks/tex1_64x64_e21bd86aa357fc08_14.png" alt="a block retexture"></img><br>
-### Original wanted poster (left), edited screenshot from in-game cutscene 4x (right) 
-<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/wanted.png" alt="wanted" width=256 height=256></img>
-<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/delfino_plaza/tex1_64x64_c87c40cf338d24f3_14.png" alt="wanted cutscene edit"></img><br>
 ### Original orange flap with missing pixel (left), upscaled and edited texture 4x (right) <br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/orange_flap.png" alt="orange flap" width=256 height=256></img>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/pinna_park/tex1_64x64_0f7a1f24224ee270_14.png" alt="orange flap retexture"></img><br>
@@ -39,7 +36,3 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/goo/tex1_256x256_m_f8922136639e8aa3_14.png"></img><br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/tex1_256x256_436f2c3599826892_14.png" width=512 height=512></img><br>
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/goo/tex1_256x256_436f2c3599826892_14.png"></img><br>
-### Original blue goo, in-game screenshot (view in new tab):
-<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo_img_up.png" alt="orginal blue goo in game screenshot" align="middle"></img><br>
-### Upscaled blue goo, in-game screenshot (view in new tab):
-<img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/blue_goo_img_up.png" alt="upscaled blue goo in game screenshot" align="middle"></img><br>
