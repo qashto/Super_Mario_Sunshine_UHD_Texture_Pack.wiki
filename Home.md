@@ -61,13 +61,10 @@ Smoothed the jagged edges of "that icky paintlike goop". I did this for all of t
 
 <img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/corona_mountain/tex1_256x256_af81713f0ba2785f_14.png"></img>
 
-### Original pipe goo
+### Warp pipe goo, upscaled 32x by qashto
 
 <img src="https://raw.githubusercontent.com/quinton-ashley/Sunshine_Comparisons/master/tex1_32x32_fa65e52b8cc76134_14.png" width=256 height=256></img>
-
-### Upscaled 32x pipe goo by qashto
-
-<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/goo/tex1_32x32_fa65e52b8cc76134_14.png"></img>
+<img src="https://raw.githubusercontent.com/quinton-ashley/Super_Mario_Sunshine_UHD_Texture_Pack/master/textures/GMS/environment/goo/tex1_32x32_fa65e52b8cc76134_14.png" width=512 height=512></img>
 
 ### Orange flap with missing pixel, upscaled and edited texture 4x by qashto
 
